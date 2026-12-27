@@ -51,16 +51,6 @@ Based on the current analysis and its eligibility filters:
 
 Electronics is the largest revenue contributor. Electronics and Accessories together account for 66.69% of analysed revenue.
 
-## Customer-segment contribution
-
-| Customer segment | Revenue | Contribution | Unique customers | Revenue per customer |
-|---|---:|---:|---:|---:|
-| Regular | 1,657,172.70 | 55.53% | 5,488 | 301.96 |
-| New | 1,038,745.20 | 34.81% | 3,407 | 304.89 |
-| VIP | 288,401.10 | 9.66% | 962 | 299.79 |
-
-Regular customers contribute the largest share of revenue (55.53%). Revenue per customer is relatively similar across all three segments, at approximately 300 dataset currency units. This suggests that the Regular segment's higher total contribution is primarily associated with its larger customer base, rather than a dramatically higher revenue per customer.
-
 ## Visualisations
 
 ### Revenue by product category
@@ -122,7 +112,7 @@ The source datasets are not included in this repository. Add them locally only i
 
 ## Future enhancements
 
-- Customer lifetime value and deeper customer-segment analysis
+- Customer-segment revenue analysis using verified notebook output
 - RFM segmentation and cohort analysis
 - Product-level performance and profitability
 - Returns/refunds reconciliation
