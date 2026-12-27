@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local data (do not commit source datasets unless redistribution is permitted)
+data/
+*.csv
+*.xlsx
+*.xls
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
