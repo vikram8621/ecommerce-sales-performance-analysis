@@ -57,10 +57,6 @@ Electronics is the largest revenue contributor. Electronics and Accessories toge
 
 ![Revenue contribution by product category](visuals/category_revenue.svg)
 
-### Revenue by customer segment
-
-![Revenue contribution by customer segment](visuals/customer_segment_revenue.svg)
-
 ## Key observations
 
 1. **Electronics concentration:** Electronics contributes just over half of analysed revenue. Product availability, pricing competitiveness and promotional execution in this category warrant close attention.
